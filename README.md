@@ -77,8 +77,6 @@ A simple and interactive **Number Guessing Game** built using **Java Swing**. Th
 
 ---
 
-## 📸 Screenshot (Optional)
-
 ## 📸 Screenshot
 
 ![Guessing game](assets/screenshot.png)
